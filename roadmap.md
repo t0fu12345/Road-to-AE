@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 2
-- **Lần học gần nhất:** 2026-12-13 (Hoàn thành Ngày 1 – `stage0/day01_bill_splitter.py`)
-- **Phần đang vướng / cần ôn lại:** Nhắc nhanh phân biệt `/` (chia thực), `//` (chia nguyên), `%` (chia dư) và cú pháp format `f-string` (`:,.0f`) ở đầu buổi Ngày 2.
-- **Mục tiêu buổi tới:** Học Ngày 2 (`if / elif / else`, `for`, `while`, `range()`) & tự code tool kiểm tra độ mạnh mật khẩu trong `stage0/day02_password_checker.py`.
+- **Đang ở:** Giai đoạn 0 – Ngày 3
+- **Lần học gần nhất:** 2026-12-14 (Hoàn thành Ngày 2 – `stage0/day02_password_checker.py`)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc Ngày 1 & Ngày 2)*
+- **Mục tiêu buổi tới:** Học Ngày 3 (`List`, `Tuple` & Slicing `a[1:4]`, `a[-1]`) & tự code app To-do list trên terminal trong `stage0/day03_todo_list.py`.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -48,7 +48,7 @@
 ### Tuần 1: Cú pháp cốt lõi & Xử lý dữ liệu
 - [x] **Ngày 1 – Biến, kiểu dữ liệu, `f-string`, `input/print` & thụt lề** *(thay `{}` và `;` của C++)*
   - *Code ra:* Tool CLI tính chi tiêu / chia tiền nhóm in bảng tóm tắt ra terminal.
-- [ ] **Ngày 2 – `if / elif / else`, vòng lặp `for`, `while`, `range()`**
+- [x] **Ngày 2 – `if / elif / else`, vòng lặp `for`, `while`, `range()`**
   - *Code ra:* Tool kiểm tra độ mạnh mật khẩu (độ dài, chữ hoa, số, ký tự đặc biệt).
 - [ ] **Ngày 3 – `List` (`std::vector`), `Tuple` & Slicing (`a[1:4]`, `a[-1]`)**
   - *Code ra:* App **To-do list** trên terminal (thêm, xem, đánh dấu xong, xóa).
