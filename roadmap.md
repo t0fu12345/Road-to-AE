@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 3
-- **Lần học gần nhất:** 2026-12-14 (Hoàn thành Ngày 2 – `stage0/day02_password_checker.py`)
-- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc Ngày 1 & Ngày 2)*
-- **Mục tiêu buổi tới:** Học Ngày 3 (`List`, `Tuple` & Slicing `a[1:4]`, `a[-1]`) & tự code app To-do list trên terminal trong `stage0/day03_todo_list.py`.
+- **Đang ở:** Giai đoạn 0 – Ngày 4
+- **Lần học gần nhất:** 2026-12-15 (Hoàn thành Ngày 3 – `stage0/day03_todo_list.py`)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc Ngày 1–3; đã nhớ Python không có `do...while`)*
+- **Mục tiêu buổi tới:** Học Ngày 4 (`Dictionary` & `Set`) & tự code script đếm tần suất từ (in Top 5 từ xuất hiện nhiều nhất) trong `stage0/day04_word_counter.py`.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -50,7 +50,7 @@
   - *Code ra:* Tool CLI tính chi tiêu / chia tiền nhóm in bảng tóm tắt ra terminal.
 - [x] **Ngày 2 – `if / elif / else`, vòng lặp `for`, `while`, `range()`**
   - *Code ra:* Tool kiểm tra độ mạnh mật khẩu (độ dài, chữ hoa, số, ký tự đặc biệt).
-- [ ] **Ngày 3 – `List` (`std::vector`), `Tuple` & Slicing (`a[1:4]`, `a[-1]`)**
+- [x] **Ngày 3 – `List` (`std::vector`), `Tuple` & Slicing (`a[1:4]`, `a[-1]`)**
   - *Code ra:* App **To-do list** trên terminal (thêm, xem, đánh dấu xong, xóa).
 - [ ] **Ngày 4 – `Dictionary` (`unordered_map`) & `Set` (`unordered_set`)**
   - *Code ra:* Script đếm tần suất từ trong 1 đoạn văn bản và in Top 5 từ xuất hiện nhiều nhất.
