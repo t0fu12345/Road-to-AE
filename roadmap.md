@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 4
-- **Lần học gần nhất:** 2026-12-15 (Hoàn thành Ngày 3 – `stage0/day03_todo_list.py`)
-- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc Ngày 1–3; đã nhớ Python không có `do...while`)*
-- **Mục tiêu buổi tới:** Học Ngày 4 (`Dictionary` & `Set`) & tự code script đếm tần suất từ (in Top 5 từ xuất hiện nhiều nhất) trong `stage0/day04_word_counter.py`.
+- **Đang ở:** Giai đoạn 0 – Ngày 4 (đang làm nốt phần Top 5)
+- **Lần học gần nhất:** 2026-12-16 (Phiên nhanh 10 phút giữ streak – hoàn thành phần đếm từ & `set` trong `stage0/day04_word_counter.py`)
+- **Phần đang vướng / cần ôn lại:** Nhớ `dict` dùng `{}` và `counts.get(word, 0) + 1` (khác `unordered_map` C++ không tự khởi tạo 0). Buổi sau mở đầu 5 phút thêm phần sắp xếp Top 5 từ xuất hiện nhiều nhất để tick `[x]` Ngày 4 rồi sang Ngày 5.
+- **Mục tiêu buổi tới:** Hoàn thiện Top 5 cho `day04_word_counter.py` (5 phút) → Học Ngày 5 (`def`, `return` nhiều giá trị, bẫy Mutability) & tách hàm cho app To-do list.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
