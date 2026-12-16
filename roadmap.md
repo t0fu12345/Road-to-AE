@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 4 (đang làm nốt phần Top 5)
-- **Lần học gần nhất:** 2026-12-16 (Phiên nhanh 10 phút giữ streak – hoàn thành phần đếm từ & `set` trong `stage0/day04_word_counter.py`)
-- **Phần đang vướng / cần ôn lại:** Nhớ `dict` dùng `{}` và `counts.get(word, 0) + 1` (khác `unordered_map` C++ không tự khởi tạo 0). Buổi sau mở đầu 5 phút thêm phần sắp xếp Top 5 từ xuất hiện nhiều nhất để tick `[x]` Ngày 4 rồi sang Ngày 5.
-- **Mục tiêu buổi tới:** Hoàn thiện Top 5 cho `day04_word_counter.py` (5 phút) → Học Ngày 5 (`def`, `return` nhiều giá trị, bẫy Mutability) & tách hàm cho app To-do list.
+- **Đang ở:** Giai đoạn 0 – Ngày 5
+- **Lần học gần nhất:** 2026-12-17 (Hoàn thành Ngày 4 – Top 5 tần suất từ trong `stage0/day04_word_counter.py`)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc Ngày 1–4: `dict`, `set`, `.get()`, `sorted` + `lambda`, giải nén `enumerate`)*
+- **Mục tiêu buổi tới:** Học Ngày 5 (`def`, `*args`/`**kwargs`, `return` nhiều giá trị & bẫy Mutability) & tách hàm cho app To-do list trong `stage0/day05_todo_functions.py`.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -52,7 +52,7 @@
   - *Code ra:* Tool kiểm tra độ mạnh mật khẩu (độ dài, chữ hoa, số, ký tự đặc biệt).
 - [x] **Ngày 3 – `List` (`std::vector`), `Tuple` & Slicing (`a[1:4]`, `a[-1]`)**
   - *Code ra:* App **To-do list** trên terminal (thêm, xem, đánh dấu xong, xóa).
-- [ ] **Ngày 4 – `Dictionary` (`unordered_map`) & `Set` (`unordered_set`)**
+- [x] **Ngày 4 – `Dictionary` (`unordered_map`) & `Set` (`unordered_set`)**
   - *Code ra:* Script đếm tần suất từ trong 1 đoạn văn bản và in Top 5 từ xuất hiện nhiều nhất.
 - [ ] **Ngày 5 – Hàm (`def`), `*args`/`**kwargs`, `return` nhiều giá trị & bẫy tham chiếu (Mutable vs Immutable)**
   - *Lưu ý C++ → Python:* Tránh lỗi *mutable default argument* (`def f(a=[]):`), hiểu `copy` vs `deepcopy`.
