@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 5
-- **Lần học gần nhất:** 2026-12-17 (Hoàn thành Ngày 4 – Top 5 tần suất từ trong `stage0/day04_word_counter.py`)
-- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc Ngày 1–4: `dict`, `set`, `.get()`, `sorted` + `lambda`, giải nén `enumerate`)*
-- **Mục tiêu buổi tới:** Học Ngày 5 (`def`, `*args`/`**kwargs`, `return` nhiều giá trị & bẫy Mutability) & tách hàm cho app To-do list trong `stage0/day05_todo_functions.py`.
+- **Đang ở:** Giai đoạn 0 – Ngày 5 (Phần 2: `*args`/`**kwargs`, bẫy Mutability & tách hàm To-do list)
+- **Lần học gần nhất:** 2026-12-18 (Phiên ngắn 10 phút – hoàn thành Ngày 5 Phần 1: `def`, tham số mặc định, `return` nhiều giá trị trong `stage0/day05_functions_intro.py`)
+- **Phần đang vướng / cần ôn lại:** Nhớ truyền tham số từ ngoài vào hàm (không gán đè tham số bên trong hàm) và trả về đúng biến kết quả (`top_words`). Buổi sau làm nốt Ngày 5 Phần 2 (`*args`/`**kwargs`, bẫy tham chiếu Mutable vs Immutable, tách hàm To-do list) để tick `[x]` Ngày 5.
+- **Mục tiêu buổi tới:** Học Ngày 5 Phần 2 (`*args`/`**kwargs`, bẫy Mutability: `def f(a=[])`, `copy` vs `deepcopy`) & tách hàm cho app To-do list trong `stage0/day05_todo_functions.py`.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -54,7 +54,7 @@
   - *Code ra:* App **To-do list** trên terminal (thêm, xem, đánh dấu xong, xóa).
 - [x] **Ngày 4 – `Dictionary` (`unordered_map`) & `Set` (`unordered_set`)**
   - *Code ra:* Script đếm tần suất từ trong 1 đoạn văn bản và in Top 5 từ xuất hiện nhiều nhất.
-- [ ] **Ngày 5 – Hàm (`def`), `*args`/`**kwargs`, `return` nhiều giá trị & bẫy tham chiếu (Mutable vs Immutable)**
+- [/] **Ngày 5 – Hàm (`def`), `*args`/`**kwargs`, `return` nhiều giá trị & bẫy tham chiếu (Mutable vs Immutable)**
   - *Lưu ý C++ → Python:* Tránh lỗi *mutable default argument* (`def f(a=[]):`), hiểu `copy` vs `deepcopy`.
   - *Code ra:* Tách lại app To-do list ngày 3 thành các hàm sạch sẽ, rõ ràng.
 - [ ] **Ngày 6 – Xử lý chuỗi (`str`), `regex` cơ bản & List/Dict Comprehension**
