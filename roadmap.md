@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 6
-- **Lần học gần nhất:** 2026-12-19 (Hoàn thành Ngày 5 – `def`, `*args`, `return` nhiều giá trị, Mutability & refactor To-do list trong `stage0/day05_todo_functions.py`)
-- **Phần đang vướng / cần ôn lại:** Nhắc nhẹ lại bẫy mutable default argument (`def f(items=None):`) khi đụng thực tế ở các bài sau (đã hiểu ví von giống biến `static` trong C++).
-- **Mục tiêu buổi tới:** Học Ngày 6 (Xử lý chuỗi `str`, `regex` cơ bản & List/Dict Comprehension) & tự code script làm sạch văn bản thô trong `stage0/day06_text_cleaner.py`.
+- **Đang ở:** Giai đoạn 0 – Ngày 7 (Chốt Tuần 1!)
+- **Lần học gần nhất:** 2026-12-20 (Hoàn thành Ngày 6 – `re.sub`, List/Dict Comprehension, `.join()` trong `stage0/day06_text_cleaner.py`)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc Ngày 1–6: `str` immutable, List/Dict Comprehension, `re.sub` cơ bản)*
+- **Mục tiêu buổi tới:** Học Ngày 7 (Đọc/ghi file `.txt`, `.json` với `with open(...)` & `pathlib.Path`) & nâng cấp app To-do list lưu thật xuống `tasks.json` trong `stage0/day07_todo_json.py`.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -57,7 +57,7 @@
 - [x] **Ngày 5 – Hàm (`def`), `*args`/`**kwargs`, `return` nhiều giá trị & bẫy tham chiếu (Mutable vs Immutable)**
   - *Lưu ý C++ → Python:* Tránh lỗi *mutable default argument* (`def f(a=[]):`), hiểu `copy` vs `deepcopy`.
   - *Code ra:* Tách lại app To-do list ngày 3 thành các hàm sạch sẽ, rõ ràng.
-- [ ] **Ngày 6 – Xử lý chuỗi (`str`), `regex` cơ bản & List/Dict Comprehension**
+- [x] **Ngày 6 – Xử lý chuỗi (`str`), `regex` cơ bản & List/Dict Comprehension**
   - *Code ra:* Script làm sạch văn bản thô (bỏ khoảng trắng thừa, bỏ dấu câu, lọc từ rác, chuẩn hóa chữ thường).
 - [ ] **Ngày 7 – Đọc/ghi file `.txt`, `.json`, `.csv` với `with open(...)` & `pathlib.Path`**
   - *Code ra:* Nâng cấp app To-do list để **lưu thật xuống file `tasks.json`** (tắt mở lại không mất dữ liệu).
