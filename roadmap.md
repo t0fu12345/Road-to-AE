@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 7 (Chốt Tuần 1!)
-- **Lần học gần nhất:** 2026-12-20 (Hoàn thành Ngày 6 – `re.sub`, List/Dict Comprehension, `.join()` trong `stage0/day06_text_cleaner.py`)
-- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc Ngày 1–6: `str` immutable, List/Dict Comprehension, `re.sub` cơ bản)*
-- **Mục tiêu buổi tới:** Học Ngày 7 (Đọc/ghi file `.txt`, `.json` với `with open(...)` & `pathlib.Path`) & nâng cấp app To-do list lưu thật xuống `tasks.json` trong `stage0/day07_todo_json.py`.
+- **Đang ở:** Giai đoạn 0 – Ngày 8 (Bắt đầu Tuần 2!)
+- **Lần học gần nhất:** 2026-12-21 (Hoàn thành Ngày 7 & Chốt trọn vẹn Tuần 1 – `stage0/day07_todo_json.py`)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã hoàn thành trọn vẹn Tuần 1: Ngày 1–7!)*
+- **Mục tiêu buổi tới:** Học Ngày 8 (`try / except / finally` chống crash & chia nhiều file `import`, `if __name__ == "__main__":`) — nâng cấp To-do list tách thành `storage.py` và `main.py`.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -59,7 +59,7 @@
   - *Code ra:* Tách lại app To-do list ngày 3 thành các hàm sạch sẽ, rõ ràng.
 - [x] **Ngày 6 – Xử lý chuỗi (`str`), `regex` cơ bản & List/Dict Comprehension**
   - *Code ra:* Script làm sạch văn bản thô (bỏ khoảng trắng thừa, bỏ dấu câu, lọc từ rác, chuẩn hóa chữ thường).
-- [ ] **Ngày 7 – Đọc/ghi file `.txt`, `.json`, `.csv` với `with open(...)` & `pathlib.Path`**
+- [x] **Ngày 7 – Đọc/ghi file `.txt`, `.json`, `.csv` với `with open(...)` & `pathlib.Path`**
   - *Code ra:* Nâng cấp app To-do list để **lưu thật xuống file `tasks.json`** (tắt mở lại không mất dữ liệu).
 
 ### Tuần 2: Tổ chức code & Kết nối thế giới bên ngoài
