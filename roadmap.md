@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 9–10 (OOP gọn nhẹ & Sản phẩm thật #1!)
-- **Lần học gần nhất:** 2026-12-22 (Hoàn thành Ngày 8 – `try / except`, tách module `storage.py` + `main.py`, `if __name__ == "__main__":` trong `stage0/day08_todo_app/`)
-- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc Ngày 1–8)*
-- **Mục tiêu buổi tới:** Học Ngày 9–10 (`Class`, `__init__`, `self`, `dataclass`) & bắt đầu làm **Sản phẩm thật #1 – Script tự động thống kê & phân loại file trong thư mục**.
+- **Đang ở:** Giai đoạn 0 – Ngày 10 (Sản phẩm thật #1 – Script tự động dọn thư mục!)
+- **Lần học gần nhất:** 2026-12-23 (Phiên ngắn – hoàn thành Ngày 9: `@dataclass`, `self`, `__str__`, Type Hints `-> bool`/`-> str` trong `stage0/day09_oop_intro.py`)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc `@dataclass`, `self`, `__str__`)*
+- **Mục tiêu buổi tới:** Hoàn thành **Ngày 10 – Sản phẩm thật #1**: dùng `FileInfo` + `pathlib` + `shutil` để quét thư mục, thống kê dung lượng theo loại file và tự phân loại vào thư mục con trong `stage0/day10_folder_organizer.py`.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -65,7 +65,7 @@
 ### Tuần 2: Tổ chức code & Kết nối thế giới bên ngoài
 - [x] **Ngày 8 – `try / except / finally` & Module/Import (chia nhiều file, `if __name__ == "__main__":`)**
   - *Code ra:* Tách To-do list thành nhiều file (`storage.py`, `main.py`) và bắt hết lỗi nhập sai / file lỗi không bị crash.
-- [ ] **Ngày 9–10 – OOP gọn nhẹ (`Class`, `__init__`, `self`, Dunder methods cơ bản, `dataclass`)**
+- [/] **Ngày 9–10 – OOP gọn nhẹ (`Class`, `__init__`, `self`, Dunder methods cơ bản, `dataclass`)**
   - **Sản phẩm thật #1 – Script tự động dọn thư mục:** Quét 1 thư mục (ví dụ `Downloads`), thống kê dung lượng và tự phân loại file (Ảnh, PDF, Video, Code) vào thư mục con.
 - [ ] **Ngày 11–12 – Hệ sinh thái hiện đại: `uv` (quản lý môi trường & package), `ruff` (lint/format), `python-dotenv`, gọi API bằng `httpx`**
   - *Code ra:* Script gọi 1 API công khai (thời tiết/tỷ giá), lọc dữ liệu JSON và hiển thị gọn trên terminal.
