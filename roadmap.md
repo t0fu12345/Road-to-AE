@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 8 (Bắt đầu Tuần 2!)
-- **Lần học gần nhất:** 2026-12-21 (Hoàn thành Ngày 7 & Chốt trọn vẹn Tuần 1 – `stage0/day07_todo_json.py`)
-- **Phần đang vướng / cần ôn lại:** *(trống — đã hoàn thành trọn vẹn Tuần 1: Ngày 1–7!)*
-- **Mục tiêu buổi tới:** Học Ngày 8 (`try / except / finally` chống crash & chia nhiều file `import`, `if __name__ == "__main__":`) — nâng cấp To-do list tách thành `storage.py` và `main.py`.
+- **Đang ở:** Giai đoạn 0 – Ngày 9–10 (OOP gọn nhẹ & Sản phẩm thật #1!)
+- **Lần học gần nhất:** 2026-12-22 (Hoàn thành Ngày 8 – `try / except`, tách module `storage.py` + `main.py`, `if __name__ == "__main__":` trong `stage0/day08_todo_app/`)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc Ngày 1–8)*
+- **Mục tiêu buổi tới:** Học Ngày 9–10 (`Class`, `__init__`, `self`, `dataclass`) & bắt đầu làm **Sản phẩm thật #1 – Script tự động thống kê & phân loại file trong thư mục**.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -63,7 +63,7 @@
   - *Code ra:* Nâng cấp app To-do list để **lưu thật xuống file `tasks.json`** (tắt mở lại không mất dữ liệu).
 
 ### Tuần 2: Tổ chức code & Kết nối thế giới bên ngoài
-- [ ] **Ngày 8 – `try / except / finally` & Module/Import (chia nhiều file, `if __name__ == "__main__":`)**
+- [x] **Ngày 8 – `try / except / finally` & Module/Import (chia nhiều file, `if __name__ == "__main__":`)**
   - *Code ra:* Tách To-do list thành nhiều file (`storage.py`, `main.py`) và bắt hết lỗi nhập sai / file lỗi không bị crash.
 - [ ] **Ngày 9–10 – OOP gọn nhẹ (`Class`, `__init__`, `self`, Dunder methods cơ bản, `dataclass`)**
   - **Sản phẩm thật #1 – Script tự động dọn thư mục:** Quét 1 thư mục (ví dụ `Downloads`), thống kê dung lượng và tự phân loại file (Ảnh, PDF, Video, Code) vào thư mục con.
