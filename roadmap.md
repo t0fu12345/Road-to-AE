@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 10 (Sản phẩm thật #1 – Script tự động dọn thư mục!)
-- **Lần học gần nhất:** 2026-12-23 (Phiên ngắn – hoàn thành Ngày 9: `@dataclass`, `self`, `__str__`, Type Hints `-> bool`/`-> str` trong `stage0/day09_oop_intro.py`)
-- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc `@dataclass`, `self`, `__str__`)*
-- **Mục tiêu buổi tới:** Hoàn thành **Ngày 10 – Sản phẩm thật #1**: dùng `FileInfo` + `pathlib` + `shutil` để quét thư mục, thống kê dung lượng theo loại file và tự phân loại vào thư mục con trong `stage0/day10_folder_organizer.py`.
+- **Đang ở:** Giai đoạn 0 – Ngày 10 (Tạm dừng ôn thi đến Thứ 6, giữ trạng thái `[/]`)
+- **Lần học gần nhất:** 2026-12-24 (WIP `stage0/day10_folder_organizer.py` — đã viết xong `CATEGORIES`, `FileInfo`, `get_category`, `scan_folder`, `organize_folder`; đang tạm dừng ở `main()`)
+- **Phần đang vướng / cần ôn lại:** Bị quá tải/mất kết nối bức tranh tổng thể khi ghép nhiều mảnh cùng lúc (`Path`, `@dataclass`, `dict` thống kê, `shutil`) trong 1 bài lớn. **Buổi tới (sau Thứ 6):** mở đầu ôn lại nhẹ 10 phút bằng 1 ví dụ siêu nhỏ 10 dòng nối `Path` → `FileInfo` → `dict` trước khi hoàn thiện `main()` của `day10_folder_organizer.py`.
+- **Mục tiêu buổi tới:** Ôn lại luồng ghép dữ liệu (10 phút) → hoàn thiện `main()` và chạy test **Sản phẩm thật #1** (`stage0/day10_folder_organizer.py`) để tick `[x]` Ngày 9–10.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
