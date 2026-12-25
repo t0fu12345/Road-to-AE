@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 10 (Tạm dừng ôn thi đến Thứ 6, giữ trạng thái `[/]`)
-- **Lần học gần nhất:** 2026-12-24 (WIP `stage0/day10_folder_organizer.py` — đã viết xong `CATEGORIES`, `FileInfo`, `get_category`, `scan_folder`, `organize_folder`; đang tạm dừng ở `main()`)
-- **Phần đang vướng / cần ôn lại:** Bị quá tải/mất kết nối bức tranh tổng thể khi ghép nhiều mảnh cùng lúc (`Path`, `@dataclass`, `dict` thống kê, `shutil`) trong 1 bài lớn. **Buổi tới (sau Thứ 6):** mở đầu ôn lại nhẹ 10 phút bằng 1 ví dụ siêu nhỏ 10 dòng nối `Path` → `FileInfo` → `dict` trước khi hoàn thiện `main()` của `day10_folder_organizer.py`.
-- **Mục tiêu buổi tới:** Ôn lại luồng ghép dữ liệu (10 phút) → hoàn thiện `main()` và chạy test **Sản phẩm thật #1** (`stage0/day10_folder_organizer.py`) để tick `[x]` Ngày 9–10.
+- **Đang ở:** Giai đoạn 0 – Ngày 11–12 (`uv`, `ruff`, `python-dotenv` & gọi API bằng `httpx`)
+- **Lần học gần nhất:** 2026-12-25 (Ôn tập Tuần 1 `stage0/review_week1.py` + Hoàn thành **Sản phẩm thật #1** `stage0/day10_folder_organizer.py`!)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã gỡ sạch vướng mắc `list`/`tuple`/`set`/`dict`, `@dataclass` và hoàn thành trọn vẹn Sản phẩm thật #1!)*
+- **Mục tiêu buổi tới:** Học Ngày 11–12 (cài & dùng `uv`, `ruff`, `python-dotenv`, gọi 1 API công khai bằng `httpx` và hiển thị JSON gọn đẹp trên terminal).
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -65,7 +65,7 @@
 ### Tuần 2: Tổ chức code & Kết nối thế giới bên ngoài
 - [x] **Ngày 8 – `try / except / finally` & Module/Import (chia nhiều file, `if __name__ == "__main__":`)**
   - *Code ra:* Tách To-do list thành nhiều file (`storage.py`, `main.py`) và bắt hết lỗi nhập sai / file lỗi không bị crash.
-- [/] **Ngày 9–10 – OOP gọn nhẹ (`Class`, `__init__`, `self`, Dunder methods cơ bản, `dataclass`)**
+- [x] **Ngày 9–10 – OOP gọn nhẹ (`Class`, `__init__`, `self`, Dunder methods cơ bản, `dataclass`)**
   - **Sản phẩm thật #1 – Script tự động dọn thư mục:** Quét 1 thư mục (ví dụ `Downloads`), thống kê dung lượng và tự phân loại file (Ảnh, PDF, Video, Code) vào thư mục con.
 - [ ] **Ngày 11–12 – Hệ sinh thái hiện đại: `uv` (quản lý môi trường & package), `ruff` (lint/format), `python-dotenv`, gọi API bằng `httpx`**
   - *Code ra:* Script gọi 1 API công khai (thời tiết/tỷ giá), lọc dữ liệu JSON và hiển thị gọn trên terminal.

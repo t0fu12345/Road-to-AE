@@ -55,8 +55,21 @@ def main():
         print("Ko có file nào")
         return
     
-    counts[f.]
+    counts = {}
+    sizes = {}
+
+    for f in files:
+        counts[f.category] = counts.get(f.category,0) + 1
+        sizes[f.category] = sizes.get(f.category,0) + f.size_kb
     
+    for cat,count in counts.items():
+        print(f"{cat}: {count} files ({sizes[cat]:,.1f} KB)")
+
+    organize_folder(folder,files,dry_run=True)
+    confirm = input("Xác nhận di chuyển thật?(Y/N): ")
+    if confirm.lower() == "y": 
+        organize_folder(folder,files,dry_run=False)
+        print("Đã dọn xong!")
 
 if __name__ == "__main__":
     main()
