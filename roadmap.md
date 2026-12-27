@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ôn tập tự lực không gợi ý (`stage0/review_no_hints.py`, trạng thái `[/]`) → chuẩn bị sang Ngày 11–12
-- **Lần học gần nhất:** 2026-12-27 (Thử thách tự lực không gợi ý `stage0/review_no_hints.py` + cập nhật `AGENTS.md` bỏ gợi ý cú pháp trong đề bài)
-- **Phần đang vướng / cần ôn lại:** Còn 4 lỗi trong `stage0/review_no_hints.py` cần tự sửa dứt điểm 10 phút đầu buổi tới: (1) Python dùng `float` không có `double` (xóa dòng auto-import `from old.lamda import double`), (2) không ép `int(input("Chọn:"))` vì có `'q'`, (3) dùng `score` thay vì `s.score` ở `case "1"` + thêm `try/except` & check `0 <= score <= 10`, (4) tính thống kê `rank`/min/max/avg trong hàm riêng + check list rỗng trước khi chia.
-- **Mục tiêu buổi tới:** Sửa dứt điểm & chạy mượt `stage0/review_no_hints.py` (10 phút) → chuyển sang **Ngày 11–12 (`uv`, `ruff`, `python-dotenv`, gọi API bằng `httpx`)**.
+- **Đang ở:** Giai đoạn 0 – Ngày 11–12 (`uv`, `ruff`, `python-dotenv` & gọi HTTP API bằng `httpx`)
+- **Lần học gần nhất:** 2026-12-27 (Hoàn thành thử thách tự lực không gợi ý `stage0/review_no_hints.py` — pass toàn bộ edge cases!)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã chốt chắc cú pháp lõi Ngày 1–10 qua bài tự lực không gợi ý)*
+- **Mục tiêu buổi tới:** Học Ngày 11–12 (cài & dùng `uv`, `ruff`, `python-dotenv`, gọi API công khai bằng `httpx` và hiển thị JSON gọn đẹp trên terminal).
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
