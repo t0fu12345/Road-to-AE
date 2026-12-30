@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 12 (Hoàn thiện `python-dotenv` + `ruff` + `dict` chọn thành phố cho `day11_api_cli`)
-- **Lần học gần nhất:** 2026-12-29 (Hoàn thành Ngày 11: cài `uv`, `httpx`, `ruff`, gọi API thật Open-Meteo trong `stage0/day11_api_cli/main.py`!)
-- **Phần đang vướng / cần ôn lại:** *(trống — đã dùng được `uv`, `httpx.get`, `raise_for_status()`, `.json()`, `try/except/else`)*
-- **Mục tiêu buổi tới:** Học Ngày 12 (`python-dotenv` đọc biến môi trường từ `.env` + `os.getenv`, nâng cấp `day11_api_cli` có menu chọn thành phố và chạy sạch `uv run ruff check .`) để tick `[x]` Ngày 11–12 rồi sang **Ngày 13–14 (`Pydantic` + gọi LLM API)**.
+- **Đang ở:** Giai đoạn 0 – Ngày 13–14 (Chặng cuối Giai đoạn 0: Type Hints + `Pydantic` + gọi LLM API thật → **Sản phẩm thật #2**!)
+- **Lần học gần nhất:** 2026-12-30 (Hoàn thành Ngày 11–12 – `uv`, `ruff`, `python-dotenv` `.env`, `httpx` trong `stage0/day11_api_cli/`)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc `uv`, `ruff`, `.env`/`os.getenv`, `httpx`, hiểu thứ tự nạp biến toàn cục trong Python so với C++)*
+- **Mục tiêu buổi tới:** Học Ngày 13–14 (`Pydantic` Structured Output & gọi LLM API `google-genai` / `openai`) để làm **Sản phẩm thật #2 – CLI tóm tắt & trích xuất tài liệu bằng AI** và tốt nghiệp Giai đoạn 0!
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -67,7 +67,7 @@
   - *Code ra:* Tách To-do list thành nhiều file (`storage.py`, `main.py`) và bắt hết lỗi nhập sai / file lỗi không bị crash.
 - [x] **Ngày 9–10 – OOP gọn nhẹ (`Class`, `__init__`, `self`, Dunder methods cơ bản, `dataclass`)**
   - **Sản phẩm thật #1 – Script tự động dọn thư mục:** Quét 1 thư mục (ví dụ `Downloads`), thống kê dung lượng và tự phân loại file (Ảnh, PDF, Video, Code) vào thư mục con.
-- [/] **Ngày 11–12 – Hệ sinh thái hiện đại: `uv` (quản lý môi trường & package), `ruff` (lint/format), `python-dotenv`, gọi API bằng `httpx`**
+- [x] **Ngày 11–12 – Hệ sinh thái hiện đại: `uv` (quản lý môi trường & package), `ruff` (lint/format), `python-dotenv`, gọi API bằng `httpx`**
   - *Code ra:* Script gọi 1 API công khai (thời tiết/tỷ giá), lọc dữ liệu JSON và hiển thị gọn trên terminal.
 - [ ] **Ngày 13–14 – Type Hints hiện đại (`list[str]`, `str | None`), `Pydantic` (Structured Output) & gọi LLM API (`google-genai` / `openai`)**
   - **Sản phẩm thật #2 – CLI Tool tóm tắt & trích xuất tài liệu bằng AI:** Đưa vào file `.txt`/`.md` → gọi LLM + `Pydantic` ép trả về JSON chuẩn (tóm tắt, 5 ý chính, action items) và xuất ra file `.md` sạch đẹp.
