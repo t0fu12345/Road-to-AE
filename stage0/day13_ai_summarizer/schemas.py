@@ -1,5 +1,6 @@
 from pydantic import BaseModel, Field, ValidationError
 
+
 class DocumentSummary(BaseModel):
     title: str = Field(...)
     summary: str = Field(min_length=10)
@@ -8,13 +9,14 @@ class DocumentSummary(BaseModel):
     confidence_score: float = Field(ge=0.0, le=1.0)
     author: str | None = None
 
+
 def format_markdown(doc: DocumentSummary) -> str:
     lines = [
         f"# {doc.title}",
         f"{doc.author or 'Ẩn danh'} | {doc.confidence_score}",
         "## Tóm tắt",
         f"{doc.summary}",
-        "## Ý chính"
+        "## Ý chính",
     ]
     for point in doc.key_points:
         lines.append(f"- {point}")
@@ -24,7 +26,8 @@ def format_markdown(doc: DocumentSummary) -> str:
 
     return "\n".join(lines)
 
-if __name__ =="__main__":
+
+if __name__ == "__main__":
     valid_json = """
     {
         "title": "Học Python AI",

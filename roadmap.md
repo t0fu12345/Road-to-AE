@@ -8,10 +8,10 @@
 
 ## Trạng thái hiện tại (Progress Tracker)
 
-- **Đang ở:** Giai đoạn 0 – Ngày 14 (Buổi cuối cùng Giai đoạn 0: cắm `google-genai` vào `schemas.py` → **Sản phẩm thật #2**!)
-- **Lần học gần nhất:** 2026-12-30 (Hoàn thành Ngày 13 – `Pydantic BaseModel`, `Field`, `ValidationError`, `model_validate_json`, Type Hints `str | None` trong `stage0/day13_ai_summarizer/schemas.py`)
-- **Phần đang vướng / cần ôn lại:** *(trống — đã nắm chắc `Pydantic BaseModel` validation & `format_markdown`)*
-- **Mục tiêu buổi tới:** Hoàn thành **Ngày 14 – Sản phẩm thật #2**: viết `stage0/day13_ai_summarizer/main.py` đọc file `.txt`/`.md`, gọi Gemini API (`google-genai`) với `response_schema=DocumentSummary` và lưu bản tóm tắt Markdown ra file → tick `[x]` Ngày 13–14 & **tốt nghiệp Giai đoạn 0!**
+- **Đang ở:** Giai đoạn 1 – Tuần 3 (Mở màn: `asyncio`, `await`, `asyncio.gather` & `asyncio.Semaphore`)
+- **Lần học gần nhất:** 2027-01-01 (**TỐT NGHIỆP GIAI ĐOẠN 0** — Hoàn thành **Sản phẩm thật #2** `stage0/day13_ai_summarizer/main.py` gọi Gemini API + Pydantic Structured Output!)
+- **Phần đang vướng / cần ôn lại:** *(trống — đã hoàn thành 100% Giai đoạn 0 từ Ngày 1–14 + 2 Sản phẩm thật; ghi nhớ bài học `load_dotenv(override=True)` khi trùng biến môi trường hệ thống)*
+- **Mục tiêu buổi tới:** Bắt đầu **Giai đoạn 1**: học `asyncio` (`async def`, `await`, `asyncio.gather`, `asyncio.Semaphore`) & `httpx.AsyncClient` để gọi nhiều API song song có kiểm soát tải.
 
 ### Quy ước đánh dấu
 - `[ ]` Chưa học
@@ -69,7 +69,7 @@
   - **Sản phẩm thật #1 – Script tự động dọn thư mục:** Quét 1 thư mục (ví dụ `Downloads`), thống kê dung lượng và tự phân loại file (Ảnh, PDF, Video, Code) vào thư mục con.
 - [x] **Ngày 11–12 – Hệ sinh thái hiện đại: `uv` (quản lý môi trường & package), `ruff` (lint/format), `python-dotenv`, gọi API bằng `httpx`**
   - *Code ra:* Script gọi 1 API công khai (thời tiết/tỷ giá), lọc dữ liệu JSON và hiển thị gọn trên terminal.
-- [/] **Ngày 13–14 – Type Hints hiện đại (`list[str]`, `str | None`), `Pydantic` (Structured Output) & gọi LLM API (`google-genai` / `openai`)**
+- [x] **Ngày 13–14 – Type Hints hiện đại (`list[str]`, `str | None`), `Pydantic` (Structured Output) & gọi LLM API (`google-genai` / `openai`)**
   - **Sản phẩm thật #2 – CLI Tool tóm tắt & trích xuất tài liệu bằng AI:** Đưa vào file `.txt`/`.md` → gọi LLM + `Pydantic` ép trả về JSON chuẩn (tóm tắt, 5 ý chính, action items) và xuất ra file `.md` sạch đẹp.
 
 ---

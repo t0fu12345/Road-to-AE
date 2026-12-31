@@ -3,6 +3,10 @@ import os
 import httpx
 from dotenv import load_dotenv
 
+load_dotenv()
+api_url = os.getenv("WEATHER_API_URL", "https://api.open-meteo.com/v1/forecast")
+timeout = int(os.getenv("REQUEST_TIMEOUT", "10"))
+default_city = os.getenv("DEFAULT_CITY", "Ha Noi")
 
 def call_api(city_name):
     lat, lon = cities[city_name]
@@ -21,12 +25,6 @@ def call_api(city_name):
         print(f"Nhiệt độ tại {city_name} là: {weather['temperature']}")
         print(f"Tốc độ gió tại {city_name} là: {weather['windspeed']}")
         print(f"Thời gian tại {city_name} là: {weather['time']}")
-
-
-load_dotenv()
-api_url = os.getenv("WEATHER_API_URL", "https://api.open-meteo.com/v1/forecast")
-timeout = int(os.getenv("REQUEST_TIMEOUT", "10"))
-default_city = os.getenv("DEFAULT_CITY", "Ha Noi")
 
 cities = {
     "Ha Noi": (21.0285, 105.8542),
